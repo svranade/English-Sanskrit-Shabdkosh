@@ -1,0 +1,332 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AB64B5BA2057ABD200286674 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB64B5B92057ABD200286674 /* Assets.xcassets */; };
+		AB64B5C82057ACF200286674 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AB64B5C62057ACF200286674 /* Main.storyboard */; };
+		AB64B5C92057ACF200286674 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AB64B5C72057ACF200286674 /* LaunchScreen.storyboard */; };
+		AB64B5CB2057AD0C00286674 /* detailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB64B5CA2057AD0C00286674 /* detailViewController.swift */; };
+		AB64B5CD2057ADD800286674 /* custombutton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB64B5CC2057ADD800286674 /* custombutton.swift */; };
+		AB64B5CF2057ADE800286674 /* customview.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB64B5CE2057ADE800286674 /* customview.swift */; };
+		AB64B5D32057AECA00286674 /* lotusflower3.png in Resources */ = {isa = PBXBuildFile; fileRef = AB64B5D02057AECA00286674 /* lotusflower3.png */; };
+		AB64B5D42057AECA00286674 /* lotusflower2.png in Resources */ = {isa = PBXBuildFile; fileRef = AB64B5D12057AECA00286674 /* lotusflower2.png */; };
+		AB64B5D52057AECA00286674 /* lotusflower.png in Resources */ = {isa = PBXBuildFile; fileRef = AB64B5D22057AECA00286674 /* lotusflower.png */; };
+		AB64B5FC2057AFC800286674 /* englishViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB64B5FB2057AFC800286674 /* englishViewController.swift */; };
+		AB64B5FE2057B11B00286674 /* dnyandeep.png in Resources */ = {isa = PBXBuildFile; fileRef = AB64B5FD2057B11B00286674 /* dnyandeep.png */; };
+		AB64B6002057B33700286674 /* tan_parchment.png in Resources */ = {isa = PBXBuildFile; fileRef = AB64B5FF2057B33600286674 /* tan_parchment.png */; };
+		AB64B6022058684100286674 /* customLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB64B6012058684100286674 /* customLabel.swift */; };
+		AB64B60420586A0100286674 /* dnyandeepViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB64B60320586A0100286674 /* dnyandeepViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AB64B5AF2057ABD200286674 /* English Sanskrit Shabdkosh.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "English Sanskrit Shabdkosh.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB64B5B22057ABD200286674 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AB64B5B92057ABD200286674 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AB64B5BE2057ABD700286674 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AB64B5C62057ACF200286674 /* Main.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = Main.storyboard; path = ../Main.storyboard; sourceTree = "<group>"; };
+		AB64B5C72057ACF200286674 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = ../LaunchScreen.storyboard; sourceTree = "<group>"; };
+		AB64B5CA2057AD0C00286674 /* detailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = detailViewController.swift; path = ../detailViewController.swift; sourceTree = "<group>"; };
+		AB64B5CC2057ADD800286674 /* custombutton.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = custombutton.swift; path = ../custombutton.swift; sourceTree = "<group>"; };
+		AB64B5CE2057ADE800286674 /* customview.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = customview.swift; path = ../customview.swift; sourceTree = "<group>"; };
+		AB64B5D02057AECA00286674 /* lotusflower3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = lotusflower3.png; sourceTree = "<group>"; };
+		AB64B5D12057AECA00286674 /* lotusflower2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = lotusflower2.png; sourceTree = "<group>"; };
+		AB64B5D22057AECA00286674 /* lotusflower.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = lotusflower.png; sourceTree = "<group>"; };
+		AB64B5FB2057AFC800286674 /* englishViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = englishViewController.swift; sourceTree = "<group>"; };
+		AB64B5FD2057B11B00286674 /* dnyandeep.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = dnyandeep.png; sourceTree = "<group>"; };
+		AB64B5FF2057B33600286674 /* tan_parchment.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = tan_parchment.png; sourceTree = "<group>"; };
+		AB64B6012058684100286674 /* customLabel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = customLabel.swift; sourceTree = "<group>"; };
+		AB64B60320586A0100286674 /* dnyandeepViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = dnyandeepViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AB64B5AC2057ABD200286674 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AB64B5A62057ABD100286674 = {
+			isa = PBXGroup;
+			children = (
+				AB64B5D02057AECA00286674 /* lotusflower3.png */,
+				AB64B5D12057AECA00286674 /* lotusflower2.png */,
+				AB64B5D22057AECA00286674 /* lotusflower.png */,
+				AB64B5B12057ABD200286674 /* English Sanskrit Shabdkosh */,
+				AB64B5B02057ABD200286674 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AB64B5B02057ABD200286674 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AB64B5AF2057ABD200286674 /* English Sanskrit Shabdkosh.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AB64B5B12057ABD200286674 /* English Sanskrit Shabdkosh */ = {
+			isa = PBXGroup;
+			children = (
+				AB64B5B22057ABD200286674 /* AppDelegate.swift */,
+				AB64B5CE2057ADE800286674 /* customview.swift */,
+				AB64B5CC2057ADD800286674 /* custombutton.swift */,
+				AB64B5B92057ABD200286674 /* Assets.xcassets */,
+				AB64B5FB2057AFC800286674 /* englishViewController.swift */,
+				AB64B5FF2057B33600286674 /* tan_parchment.png */,
+				AB64B5C62057ACF200286674 /* Main.storyboard */,
+				AB64B60320586A0100286674 /* dnyandeepViewController.swift */,
+				AB64B6012058684100286674 /* customLabel.swift */,
+				AB64B5FD2057B11B00286674 /* dnyandeep.png */,
+				AB64B5CA2057AD0C00286674 /* detailViewController.swift */,
+				AB64B5C72057ACF200286674 /* LaunchScreen.storyboard */,
+				AB64B5BE2057ABD700286674 /* Info.plist */,
+			);
+			path = "English Sanskrit Shabdkosh";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AB64B5AE2057ABD200286674 /* English Sanskrit Shabdkosh */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AB64B5C12057ABD700286674 /* Build configuration list for PBXNativeTarget "English Sanskrit Shabdkosh" */;
+			buildPhases = (
+				AB64B5AB2057ABD200286674 /* Sources */,
+				AB64B5AC2057ABD200286674 /* Frameworks */,
+				AB64B5AD2057ABD200286674 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "English Sanskrit Shabdkosh";
+			productName = "English Sanskrit Shabdkosh";
+			productReference = AB64B5AF2057ABD200286674 /* English Sanskrit Shabdkosh.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AB64B5A72057ABD100286674 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0830;
+				LastUpgradeCheck = 0830;
+				ORGANIZATIONNAME = "Sumedha Gogate";
+				TargetAttributes = {
+					AB64B5AE2057ABD200286674 = {
+						CreatedOnToolsVersion = 8.3.3;
+						DevelopmentTeam = ME3T6AGXP6;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = AB64B5AA2057ABD200286674 /* Build configuration list for PBXProject "English Sanskrit Shabdkosh" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AB64B5A62057ABD100286674;
+			productRefGroup = AB64B5B02057ABD200286674 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AB64B5AE2057ABD200286674 /* English Sanskrit Shabdkosh */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AB64B5AD2057ABD200286674 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB64B6002057B33700286674 /* tan_parchment.png in Resources */,
+				AB64B5D42057AECA00286674 /* lotusflower2.png in Resources */,
+				AB64B5FE2057B11B00286674 /* dnyandeep.png in Resources */,
+				AB64B5D32057AECA00286674 /* lotusflower3.png in Resources */,
+				AB64B5D52057AECA00286674 /* lotusflower.png in Resources */,
+				AB64B5BA2057ABD200286674 /* Assets.xcassets in Resources */,
+				AB64B5C92057ACF200286674 /* LaunchScreen.storyboard in Resources */,
+				AB64B5C82057ACF200286674 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AB64B5AB2057ABD200286674 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB64B5CD2057ADD800286674 /* custombutton.swift in Sources */,
+				AB64B6022058684100286674 /* customLabel.swift in Sources */,
+				AB64B5CB2057AD0C00286674 /* detailViewController.swift in Sources */,
+				AB64B5CF2057ADE800286674 /* customview.swift in Sources */,
+				AB64B5FC2057AFC800286674 /* englishViewController.swift in Sources */,
+				AB64B60420586A0100286674 /* dnyandeepViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AB64B5BF2057ABD700286674 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AB64B5C02057ABD700286674 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AB64B5C22057ABD700286674 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = ME3T6AGXP6;
+				INFOPLIST_FILE = "English Sanskrit Shabdkosh/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sumedha1.English-Sanskrit-Shabdkosh";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 3.0;
+			};
+			name = Debug;
+		};
+		AB64B5C32057ABD700286674 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = ME3T6AGXP6;
+				INFOPLIST_FILE = "English Sanskrit Shabdkosh/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sumedha1.English-Sanskrit-Shabdkosh";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 3.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AB64B5AA2057ABD200286674 /* Build configuration list for PBXProject "English Sanskrit Shabdkosh" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB64B5BF2057ABD700286674 /* Debug */,
+				AB64B5C02057ABD700286674 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AB64B5C12057ABD700286674 /* Build configuration list for PBXNativeTarget "English Sanskrit Shabdkosh" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB64B5C22057ABD700286674 /* Debug */,
+				AB64B5C32057ABD700286674 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AB64B5A72057ABD100286674 /* Project object */;
+}
